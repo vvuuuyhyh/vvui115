@@ -17,7 +17,7 @@ jobs:
       run: Expand-Archive ngrok.zip
 
     - name: Auth ngrok
-      run: .\ngrok\ngrok.exe authtoken 2hGg5k0Lb8iKoTxxZzA3n5O7OUl_4eXQgphcZ6EqH9MBqUWBw
+      run: .\ngrok\ngrok.exe authtoken 2hcSIkQqiJVBg1jAnav6kCADznv_7HHWX37LDbRqkCjuJYGB9
     - name: Enable TS
       run: Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -Value 0
 
