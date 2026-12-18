@@ -1,7 +1,7 @@
 name: sixhour-12
 on:
   schedule:
-    - cron: '2 8 * * 4'  # 每周一（UTC时间周日23点）
+    - cron: '5 1 * * 5'  # 每周一（UTC时间周日23点）
   workflow_dispatch:  # 允许手动触发
 jobs:
   build:
